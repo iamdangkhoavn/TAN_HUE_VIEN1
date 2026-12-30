@@ -1,0 +1,317 @@
+/* ============ BẢNG MÀU: TRẮNG - KEM TƯƠI - CAM ĐÀO ============ */
+:root {
+  --trang: #ffffff;
+  --kem: #fff6e8;
+  --dao-nhat: #ffe1cc;
+  --dao: #ffc9a3;
+  --cam-dao: #ff9f68;
+  --cam-dao-dam: #e8743b;
+  --chu: #4a2c1a;
+  --chu-phu: #7a5a45;
+  --gia: #c2561e;
+}
+
+@keyframes bgDao {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+@keyframes nutDao {
+  0%,
+  100% {
+    box-shadow:
+      0 8px 20px rgba(232, 116, 59, 0.35),
+      0 0 0 0 rgba(255, 159, 104, 0.6);
+  }
+  70% {
+    box-shadow:
+      0 8px 20px rgba(232, 116, 59, 0.35),
+      0 0 0 16px rgba(255, 159, 104, 0);
+  }
+}
+
+/* ---------- Nền toàn trang ---------- */
+.stApp,
+[data-testid="stAppViewContainer"] {
+  background: linear-gradient(
+    -45deg,
+    #ffffff,
+    #fff4e0,
+    #ffe1cc,
+    #fff8ec,
+    #ffd5b8,
+    #ffffff
+  ) !important;
+  background-size: 400% 400% !important;
+  animation: bgDao 18s ease infinite !important;
+}
+.stApp h2,
+.stApp h3 {
+  color: var(--chu) !important;
+  text-shadow: none !important;
+}
+
+/* ---------- Nhãn và ô nhập ---------- */
+.stApp [data-testid="stWidgetLabel"] p,
+.stApp [data-testid="stWidgetLabel"] label,
+.stApp [data-testid="stRadio"] label p {
+  color: var(--chu) !important;
+}
+.stApp [data-testid="stTextInput"] input,
+.stApp [data-testid="stNumberInput"] input {
+  background: var(--trang) !important;
+  color: var(--chu) !important;
+  border: 2px solid var(--dao) !important;
+  border-radius: 12px !important;
+}
+.stApp [data-testid="stTextInput"] input:focus,
+.stApp [data-testid="stNumberInput"] input:focus {
+  box-shadow: 0 0 0 3px rgba(255, 159, 104, 0.45) !important;
+}
+.stApp [data-testid="stNumberInput"] button {
+  background: var(--dao) !important;
+  color: var(--chu) !important;
+}
+.stApp [data-testid="stNumberInput"] button:hover {
+  background: var(--cam-dao) !important;
+}
+.stApp [data-testid="stSelectbox"] div[data-baseweb="select"] > div,
+.stApp [data-testid="stMultiSelect"] div[data-baseweb="select"] > div {
+  background: var(--trang) !important;
+  border: 2px solid var(--dao) !important;
+  border-radius: 12px !important;
+}
+
+/* ---------- Nút bấm ---------- */
+.stApp .stButton > button,
+.stApp [data-testid="stPageLink"] a {
+  background: linear-gradient(135deg, #ffcba8, #ff9f68) !important;
+  border: 3px solid #ffffff !important;
+  animation: nutDao 2.6s infinite !important;
+}
+.stApp [data-testid="stFormSubmitButton"] > button,
+.stApp [data-testid="stDownloadButton"] > button {
+  background: linear-gradient(135deg, #ffcba8, #ff9f68) !important;
+  border: 3px solid #ffffff !important;
+  box-shadow: 0 8px 20px rgba(232, 116, 59, 0.35) !important;
+}
+.stApp [data-testid="stFormSubmitButton"] > button:hover,
+.stApp [data-testid="stDownloadButton"] > button:hover {
+  box-shadow: 0 14px 28px rgba(232, 116, 59, 0.5) !important;
+}
+.stApp .stButton > button p,
+.stApp [data-testid="stFormSubmitButton"] > button p,
+.stApp [data-testid="stDownloadButton"] > button p,
+.stApp [data-testid="stPageLink"] a p {
+  color: #3a1d0e !important;
+}
+.stApp a.nut {
+  background: linear-gradient(135deg, #ffcba8, #ff9f68) !important;
+  color: #3a1d0e !important;
+  box-shadow: 0 6px 16px rgba(232, 116, 59, 0.4) !important;
+}
+.stApp .cn-card a {
+  background: linear-gradient(135deg, #ffcba8, #ff9f68) !important;
+  color: #3a1d0e !important;
+}
+
+/* ---------- Khung nền sáng (trước là khung tối) ---------- */
+.stApp .marquee,
+.stApp .wish,
+.stApp .gio,
+.stApp .tt-box,
+.stApp .rong,
+.stApp .bar-box,
+.stApp .bc,
+.stApp [data-testid="stForm"],
+.stApp [data-testid="stExpander"] details {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border: 2px solid var(--dao) !important;
+  color: var(--chu) !important;
+  box-shadow: 0 8px 22px rgba(232, 116, 59, 0.18) !important;
+}
+.stApp .rong {
+  border-style: dashed !important;
+}
+.stApp .tt-box b,
+.stApp .gio-dong b,
+.stApp .ct .dong b {
+  color: var(--gia) !important;
+}
+.stApp .gio-tong b,
+.stApp .ct .tong b,
+.stApp .bar-so {
+  color: var(--cam-dao-dam) !important;
+}
+.stApp .gio-dong small,
+.stApp .tt-box small {
+  color: var(--chu-phu) !important;
+}
+.stApp .gio-dong,
+.stApp .ct .dong {
+  border-bottom: 1px dashed var(--dao) !important;
+}
+.stApp .ct,
+.stApp .bar-nhan {
+  color: var(--chu) !important;
+}
+.stApp .phan-thong-tin {
+  color: var(--chu) !important;
+}
+.stApp .ghi-chu-nho,
+.stApp .footer {
+  color: var(--chu-phu) !important;
+}
+
+/* ---------- Tiêu đề dạng viên thuốc ---------- */
+.stApp .tieude {
+  background: linear-gradient(90deg, #ffd9bf, #ffb38a, #ffd9bf) !important;
+  background-size: 200% 100% !important;
+  color: var(--chu) !important;
+  box-shadow: 0 6px 16px rgba(232, 116, 59, 0.25) !important;
+}
+
+/* ---------- Banner đầu trang ---------- */
+.stApp .hero {
+  border: 2px solid var(--dao) !important;
+  box-shadow: 0 12px 30px rgba(232, 116, 59, 0.25) !important;
+}
+.stApp .hero-nho,
+.stApp .hero-ql,
+.stApp .hero.khong-anh {
+  background: linear-gradient(120deg, #ffe1cc, #ffc9a3, #fff0e0) !important;
+  border: 2px solid var(--dao) !important;
+  box-shadow: 0 12px 30px rgba(232, 116, 59, 0.25) !important;
+}
+.stApp .hero-nho h1,
+.stApp .hero-ql h1,
+.stApp .hero.khong-anh h1 {
+  color: var(--chu) !important;
+  animation: popIn 0.9s ease both !important;
+}
+.stApp .hero-nho p,
+.stApp .hero-ql p,
+.stApp .hero.khong-anh p {
+  color: var(--chu-phu) !important;
+  text-shadow: none !important;
+}
+
+/* ---------- Thẻ thông tin, món ăn, chi nhánh ---------- */
+.stApp .card,
+.stApp .mon,
+.stApp .mon-card,
+.stApp .cn-card {
+  background: linear-gradient(145deg, #ffffff, #fff1e0) !important;
+  border: 2px solid var(--dao) !important;
+}
+.stApp .card h4,
+.stApp .mon b,
+.stApp .mon-card .ten,
+.stApp .cn-card h4 {
+  color: var(--chu) !important;
+}
+.stApp .mon span,
+.stApp .mon-card .gia {
+  color: var(--gia) !important;
+}
+.stApp .mon-card .tag {
+  background: var(--cam-dao) !important;
+  color: var(--chu) !important;
+}
+.stApp .bc-item {
+  border: 3px solid var(--dao) !important;
+}
+
+/* ---------- Trang quản lý ---------- */
+.stApp .khoa h1 {
+  color: var(--chu) !important;
+  animation: none !important;
+}
+.stApp .khoa p {
+  color: var(--chu-phu) !important;
+}
+.stApp .stat {
+  color: var(--chu) !important;
+  border: 2px solid #ffffff !important;
+}
+.stApp .stat:not(.canh-bao) {
+  box-shadow: 0 10px 24px rgba(232, 116, 59, 0.18) !important;
+}
+.stApp .stat .so {
+  text-shadow: none !important;
+}
+.stApp .stat.s1 {
+  background: linear-gradient(135deg, #ffd0b0, #ffb38a) !important;
+}
+.stApp .stat.s2 {
+  background: linear-gradient(135deg, #ffd2cc, #ffa79e) !important;
+}
+.stApp .stat.s3 {
+  background: linear-gradient(135deg, #d6f0dc, #a8dcb5) !important;
+}
+.stApp .stat.s4 {
+  background: linear-gradient(135deg, #e8dcf8, #cdb8ee) !important;
+}
+.stApp .chuong {
+  background: #ffe0da !important;
+  color: #8a1f10 !important;
+  border: 2px solid #ff8a7a !important;
+}
+
+.stApp button[data-baseweb="tab"] p {
+  color: var(--chu-phu) !important;
+}
+.stApp button[data-baseweb="tab"][aria-selected="true"] p {
+  color: var(--gia) !important;
+  text-shadow: none !important;
+}
+.stApp [data-baseweb="tab-highlight"] {
+  background: var(--cam-dao) !important;
+}
+.stApp [data-baseweb="tab-border"] {
+  background: var(--dao) !important;
+}
+
+.stApp [data-testid="stExpander"] summary p {
+  color: var(--chu) !important;
+}
+.stApp [data-testid="stExpander"] summary svg {
+  color: var(--chu) !important;
+  fill: var(--chu) !important;
+}
+
+.stApp .bar {
+  background: linear-gradient(
+    90deg,
+    #ffd9bf,
+    #ff9f68,
+    #e8743b,
+    #ffd9bf
+  ) !important;
+  background-size: 200% 100% !important;
+}
+.stApp .bar-nen {
+  background: rgba(255, 159, 104, 0.22) !important;
+}
+
+.stApp .bang {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border: 2px solid var(--dao) !important;
+}
+.stApp .bang th {
+  background: linear-gradient(90deg, #ffd9bf, #ffb38a) !important;
+  color: var(--chu) !important;
+}
+.stApp .bang td {
+  color: var(--chu) !important;
+  border-bottom: 1px dashed var(--dao) !important;
+}
+.stApp .bang tr:hover td {
+  background: rgba(255, 159, 104, 0.15) !important;
+}
